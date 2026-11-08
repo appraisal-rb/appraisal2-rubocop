@@ -26,6 +26,12 @@ Please file a bug if you notice a violation of semantic versioning.
   - configuration (1)
   - dependencies (17)
 
+- [kc] kettle-jem/template: updated 15 project files:
+  - code and tests (2)
+  - documentation (1)
+  - other (3)
+  - workflows (9)
+
 ### Deprecated
 
 ### Removed

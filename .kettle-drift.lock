@@ -3,8 +3,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        47,
-        98
+        57,
+        108
       ]
     }
   ],
@@ -35,13 +35,21 @@
       ]
     }
   ],
-  "if: ${{ !env.ACT && matrix.ruby == 'jruby' }}\nrun: bundle install --jobs 4": [
+  "out != \"\" { print > out }\n' \"$bundle\"": [
     {
-      "file": ".github/workflows/dep-heads.yml",
+      "file": ".github/workflows/current.yml",
       "lines": [
-        90,
-        163,
-        237
+        95,
+        124
+      ]
+    }
+  ],
+  "subject=\"$(openssl x509 -in \"$file\" -noout -subject 2>/dev/null || true)\"\nif [ -n \"$subject\" ] && matches \"$subject\"; then": [
+    {
+      "file": ".github/workflows/current.yml",
+      "lines": [
+        103,
+        127
       ]
     }
   ]
