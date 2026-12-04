@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.6] - 2026-12-04
+
+- TAG: [v1.0.6][1.0.6t]
+- COVERAGE: 100.00% -- 86/86 lines in 4 files
+- BRANCH COVERAGE: 95.83% -- 23/24 branches in 4 files
+- 26.32% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 71 project files since the last release:
   - code and tests (3)
   - configuration (2)
@@ -42,17 +59,11 @@ Please file a bug if you notice a violation of semantic versioning.
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false` and `Jitujoshi71/soft-fail`) so macOS runner starvation does not turn the Current MRI badge red.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [1.0.5] - 2026-10-21
 
@@ -320,7 +331,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Replaced the hardcoded local `appraisal2` Gemfile path with ENV-driven
   `nomono` sibling workspace wiring.
 
-[Unreleased]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.5...v1.0.6
+[1.0.6t]: https://github.com/appraisal-rb/appraisal2-rubocop/releases/tag/v1.0.6
 [1.0.5]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.4...v1.0.5
 [1.0.5t]: https://github.com/appraisal-rb/appraisal2-rubocop/releases/tag/v1.0.5
 [1.0.4]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.3...v1.0.4
