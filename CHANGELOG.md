@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 11 project files since the last release:
-  - dependencies (8)
-  - documentation (1)
-  - other (2)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [1.0.7] - 2026-12-04
+
+- TAG: [v1.0.7][1.0.7t]
+- COVERAGE: 100.00% -- 86/86 lines in 4 files
+- BRANCH COVERAGE: 95.83% -- 23/24 branches in 4 files
+- 26.32% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 11 project files since the last release:
+  - dependencies (8)
+  - documentation (1)
+  - other (2)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [1.0.6] - 2026-12-04
 
@@ -339,7 +348,9 @@ Please file a bug if you notice a violation of semantic versioning.
 - Replaced the hardcoded local `appraisal2` Gemfile path with ENV-driven
   `nomono` sibling workspace wiring.
 
-[Unreleased]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.6...HEAD
+[Unreleased]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.7...HEAD
+[1.0.7]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.6...v1.0.7
+[1.0.7t]: https://github.com/appraisal-rb/appraisal2-rubocop/releases/tag/v1.0.7
 [1.0.6]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.5...v1.0.6
 [1.0.6t]: https://github.com/appraisal-rb/appraisal2-rubocop/releases/tag/v1.0.6
 [1.0.5]: https://github.com/appraisal-rb/appraisal2-rubocop/compare/v1.0.4...v1.0.5
