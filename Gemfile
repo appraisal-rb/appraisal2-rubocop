@@ -18,10 +18,10 @@ git_source(:gitlab) { |repo_name| "https://gitlab.com/#{repo_name}" }
 # Include dependencies from appraisal2-rubocop.gemspec
 gemspec
 
-gem "kettle-family", "~> 1.3", ">= 1.3.63"
+gem "kettle-family", "~> 1.3", ">= 1.3.67"
 
 # Local workspace dependency wiring for *_local.gemfile overrides
-gem "nomono", "~> 1.1", ">= 1.1.22", require: false # ruby >= 3.2.0
+gem "nomono", "~> 1.1", ">= 1.1.23", require: false # ruby >= 3.2.0
 
 # Direct sibling dependencies (env-switched via APPRAISAL_RB_DEV)
 direct_sibling_gems = %w[
@@ -40,7 +40,7 @@ if direct_sibling_gems.any? &&
   # Bootstrapping nomono here cannot rely on a plain `gem "nomono", ...` line.
   # Bundler records that dependency during Gemfile evaluation, but it does not
   # activate that exact version before the immediate `require "nomono/bundler"`.
-  nomono_activation_requirements = ["~> 1.1", ">= 1.1.22"]
+  nomono_activation_requirements = ["~> 1.1", ">= 1.1.23"]
   nomono_requirement = Gem::Requirement.new(nomono_activation_requirements)
   nomono_already_activated = Gem.loaded_specs["nomono"]
   nomono_eval_gemfile = Array(instance_variable_get(:@gemfiles)).first
@@ -87,7 +87,7 @@ if direct_sibling_gems.any? &&
 
     eval_nomono_gems(
       gems: direct_sibling_gems,
-      requirements: {"appraisal2" => [">= 3.2.6"]},
+      requirements: {"appraisal2" => [">= 3.2.7"]},
       prefix: "APPRAISAL_RB",
       path_env: "APPRAISAL_RB_DEV",
       root: ["src", "my", "appraisal-rb"],
