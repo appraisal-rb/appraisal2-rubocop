@@ -18,7 +18,7 @@ git_source(:gitlab) { |repo_name| "https://gitlab.com/#{repo_name}" }
 # Include dependencies from appraisal2-rubocop.gemspec
 gemspec
 
-gem "kettle-family", "~> 1.3", ">= 1.3.69"
+gem "kettle-family", "~> 1.3", ">= 1.3.72"
 
 # Local workspace dependency wiring for *_local.gemfile overrides
 gem "nomono", "~> 1.1", ">= 1.1.23", require: false # ruby >= 3.2.0
@@ -87,7 +87,7 @@ if direct_sibling_gems.any? &&
 
     eval_nomono_gems(
       gems: direct_sibling_gems,
-      requirements: {"appraisal2" => [">= 3.2.7"]},
+      requirements: {"appraisal2" => [">= 3.2.8"]},
       prefix: "APPRAISAL_RB",
       path_env: "APPRAISAL_RB_DEV",
       root: ["src", "my", "appraisal-rb"],
